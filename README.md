@@ -7,8 +7,6 @@ Aplikasi web untuk mencatat stok bahan baku, hasil produksi, dan upah karyawan p
 
 **Web online:** https://putrack.vercel.app
 
-**Video demo:** https://drive.google.com/drive/folders/1avj4rm6I8N9gRyLvk1BZiclaBX9DLN_U?usp=sharing
-
 ![ERD PUTrack](ERD-PUTrack.png)
 
 ## Langkah menjalankan project
