@@ -5,6 +5,8 @@ Aplikasi web untuk mencatat stok bahan baku, hasil produksi, dan upah karyawan p
 **Teknologi:** PostgreSQL, Node.js, Express, HTML/CSS/JavaScript.
 **Database:** 14 tabel, dengan view, function, trigger, cursor, dan stored procedure.
 
+**Web online:** https://putrack.vercel.app
+
 **Video demo:** ISI_LINK_VIDEO_DI_SINI
 
 ![ERD PUTrack](ERD-PUTrack.png)
